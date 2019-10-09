@@ -6,13 +6,14 @@ function withoutExtension(fileName) {
 }
 
 function generateMarkdownLine(depth, dir, file, numbering) {
+  const nameWithoutExtension = withoutExtension(file);
   return numbering
     ? new Array(depth + 1).join("  ") +
         `${numbering}. [${
-          withoutExtension(file).match(/[0-9]+. +(.+)$/)[1]
-        }](${path.join(dir, file)})`
+          nameWithoutExtension.match(/[0-9]+. +(.+)$/)[1]
+        }](${nameWithoutExtension})`
     : new Array(depth + 1).join("  ") +
-        `- [${withoutExtension(file)}](${path.join(dir, file)})`;
+        `- [${nameWithoutExtension}](${nameWithoutExtension})`;
 }
 
 async function walk(dir, fileList = [], depth = 0) {
@@ -32,7 +33,7 @@ async function walk(dir, fileList = [], depth = 0) {
       } else {
         const title = file.match(/[0-9]+. +(.+)$/)[1];
         if (title) {
-          fileList.push(generateMarkdownLine(depth, dir, file));
+          fileList.push(generateMarkdownLine(depth, dir, file, numbering));
         } else {
           fileList.push(generateMarkdownLine(depth, dir, file));
         }
