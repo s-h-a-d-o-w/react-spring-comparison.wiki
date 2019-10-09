@@ -32,7 +32,7 @@ async function walk(dir, fileList = [], depth = 0) {
       } else {
         const title = file.match(/[0-9]+. +(.+)$/)[1];
         if (title) {
-          fileList.push(generateMarkdownLine(depth, dir, file, numbering));
+          fileList.push(generateMarkdownLine(depth, dir, file));
         } else {
           fileList.push(generateMarkdownLine(depth, dir, file));
         }
