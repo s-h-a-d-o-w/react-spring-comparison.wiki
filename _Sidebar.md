@@ -1,5 +1,3 @@
 - [Home](Home.md)
-  - [Invisible Page](Invisible/Invisible Page)
-    - [Check Order](Invisible\Level 2\Check Order.md)
-    - [Nested Deeper](Invisible\Level 2\Nested Deeper.md)
+- [Invisible Page](Invisible/Invisible Page.md)
 - [Page-1](Page-1.md)
