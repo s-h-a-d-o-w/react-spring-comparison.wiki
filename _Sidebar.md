@@ -1,3 +1,3 @@
 - [Home](Home.md)
-- [Invisible Page](Invisible/Invisible Page)
+- [Invisible Page](https://github.com/s-h-a-d-o-w/react-spring-comparison/wiki/Invisible-Page)
 - [Page-1](Page-1.md)
