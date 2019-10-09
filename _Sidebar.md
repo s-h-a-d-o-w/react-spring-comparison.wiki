@@ -1,2 +1,2 @@
-- [Home](Home.md)
-- [Page-1](Page-1.md)
+- [Home](Home)
+- [Page-1](Page-1)
