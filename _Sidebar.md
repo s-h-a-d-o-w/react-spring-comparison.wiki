@@ -1,5 +1,5 @@
 - [Home](Home.md)
-  - [Invisible Page](Invisible/Invisible Page.md)
+  - [Invisible Page](Invisible/Invisible Page)
     - [Check Order](Invisible/Level 2/Check Order.md)
       - [Manual Order](Invisible/Level 2/Level 3/1. Manual Order.md)
       - [Manual Order](Invisible/Level 2/Level 3/10. Manual Order.md)
