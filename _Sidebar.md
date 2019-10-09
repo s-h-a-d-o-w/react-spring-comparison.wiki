@@ -1,3 +1,3 @@
 - [Home](Home)
-  - [Invisible Page](Invisible Page)
+- [Invisible Page](Invisible Page)
 - [Page-1](Page-1)
