@@ -1,6 +1,6 @@
 - [Home](Home)
   - [Invisible Page](Invisible/Invisible Page)
-    - [Check Order](Invisible/Level 2/Check Order)
+    - [Check Order](Check Order)
       - [Manual Order](Invisible/Level 2/Level 3/1. Manual Order)
       - [Manual Order](Invisible/Level 2/Level 3/10. Manual Order)
       - [A Manual Order](Invisible/Level 2/Level 3/2. A Manual Order)
