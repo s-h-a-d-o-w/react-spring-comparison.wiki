@@ -1,3 +1,3 @@
 - [Home](Home)
-- [Invisible Page](./Invisible/Invisible Page)
+- [Invisible Page](./Invisible/Invisible Page.md)
 - [Page-1](Page-1)
