@@ -1,5 +1,3 @@
 - [Home](Home)
   - [Invisible Page](Invisible Page)
-    - [Page A Level 2](Page A Level 2)
-    - [Page B Level 2](Page B Level 2)
 - [Page-1](Page-1)
